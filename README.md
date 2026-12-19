@@ -1,3 +1,13 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12,20,28&height=210&section=header&text=UPI%20Payment%20Toolkit&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=URIs%20%C2%B7%20intents%20%C2%B7%20QR%20%C2%B7%20validation%20%C2%B7%20FastAPI&descAlignY=60&descAlign=50&animation=twinkling" width="100%" alt="UPI Payment Toolkit banner" />
+
+<a href="https://github.com/sumaldevservices-alt/upi-payment-toolkit">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=NPCI-compliant+UPI+URIs+in+one+call;PhonePe+%C2%B7+GPay+%C2%B7+Paytm+%C2%B7+BHIM+%C2%B7+CRED+intents;QR+as+PNG+bytes+or+Base64+data-URI;Strict+VPA+%26+12-digit+UTR+validation" alt="Typing SVG" />
+</a>
+
+</div>
+
 # 💳 UPI Payment Toolkit
 
 > **High‑performance** Python library & micro‑service to **generate NPCI‑compliant UPI payment URIs**, deep‑link intents for major UPI apps, **dynamic QR codes**, and **strict VPA/UTR validation**.
